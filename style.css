@@ -1,0 +1,105 @@
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6fc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .todo-container {
+      background: #fff;
+      width: 360px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 15px;
+    }
+
+    .input-box {
+      display: flex;
+      margin-bottom: 15px;
+    }
+
+    .input-box input {
+      flex: 1;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px 0 0 5px;
+      outline: none;
+    }
+
+    .input-box button {
+      padding: 8px 12px;
+      border: none;
+      background: #4CAF50;
+      color: white;
+      border-radius: 0 5px 5px 0;
+      cursor: pointer;
+    }
+
+    .filter {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 15px;
+    }
+
+    .filter button {
+      flex: 1;
+      margin: 0 3px;
+      padding: 6px;
+      border: 1px solid #ccc;
+      background: #eee;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .filter button.active {
+      background: #4CAF50;
+      color: #fff;
+      border-color: #4CAF50;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    li {
+      background: #f9f9f9;
+      padding: 8px 10px;
+      margin-bottom: 8px;
+      border-radius: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    li.completed span {
+      text-decoration: line-through;
+      color: gray;
+    }
+
+    li span {
+      flex: 1;
+      margin-left: 5px;
+    }
+
+    .actions button {
+      border: none;
+      background: #ccc;
+      color: white;
+      border-radius: 5px;
+      padding: 4px 8px;
+      margin-left: 4px;
+      cursor: pointer;
+    }
+
+    .edit { background: #2196F3; }
+    .delete { background: #f44336; }
